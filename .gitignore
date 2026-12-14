@@ -1,0 +1,7 @@
+build/
+.DS_Store
+# Biner besar (ffmpeg, ffprobe, gs) melebihi batas 100 MB GitHub; build.sh memakainya bila ada, lihat README
+vendor/bin/ffmpeg
+vendor/bin/ffprobe
+vendor/bin/gs
+vendor/lib/

@@ -1,0 +1,7 @@
+Ghostscript 9.56.1, (C) Artifex Software, Inc.
+Lisensi: GNU Affero General Public License v3 (AGPL-3.0), https://www.gnu.org/licenses/agpl-3.0.html
+Kode sumber: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/tag/gs9561
+
+Berkas gs dan pustaka di folder lib (fontconfig, freetype, harfbuzz, glib, dan lainnya) disalin tanpa diubah
+isinya dari Inkscape untuk macOS (https://inkscape.org), lalu ditandatangani ulang. Kompresin menjalankannya
+sebagai program terpisah untuk mengompres PDF.
